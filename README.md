@@ -1,5 +1,6 @@
 # Burnout Dataset Analysis Report
 
+![Dashboard](images/dashboard_image.png)
 ![Power BI](https://img.shields.io/badge/Power_BI-F2C811?style=for-the-badge&logo=powerbi&logoColor=black)
 ![Python](https://img.shields.io/badge/Python-3776AB?style=for-the-badge&logo=python&logoColor=white)
 ![SQL](https://img.shields.io/badge/SQL-CC2927?style=for-the-badge&logo=postgresql&logoColor=white)
@@ -11,6 +12,7 @@ A data analysis project focused on student mental health and burnout, utilizing 
 Based on the *Data Engineering Lifecycle* (Reis & Housley, 2022), the project was divided into:
 1. **Extraction:** Synthetic data collection via CSV.
 2. **Validation & Cleaning:** Null value handling, ordinal column normalization, and type integrity checking (Python/Colab).
+Validation script [here](src/etl_pipeline.py)
 3. **Storage:** Relational modeling and batch ingestion.
 4. **Visualization:** Interactive Power BI dashboard featuring course-specific analysis and infrastructure impact.
 
@@ -18,6 +20,10 @@ Based on the *Data Engineering Lifecycle* (Reis & Housley, 2022), the project wa
 - **Original Dataset:** [Kaggle](https://www.kaggle.com/datasets/sehaj1104/student-mental-health-and-burnout-dataset)
 - **Cleaning Notebook (Part 1):** [Google Colab](https://colab.research.google.com/drive/1BICvNcR4nI_PgLB-BOejiVRb41UE3vIQ?usp=sharing)
 - **Cleaning Notebook (Part 2):** [Google Colab](https://colab.research.google.com/drive/1HxEYtBwSo-f9v8f8p7sjFu5AUhlwJl_b?usp=sharing)
+- **ETL Pipeline:** [src/etl_pipeline.py](src/etl_pipeline.py)
+- **Data Analisys Report PT-BR:** [Data_Analisys_Report_PT-BR.md](Data_Analisys_Report_PT-BR.md)
+- **Data Analisys Report EN:** [Data_Analisys_Report_EN.md](Data_Analisys_Report_EN.md)
+
 
 ## 🛠️ Technologies Used
 - **Language:** Python
