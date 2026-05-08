@@ -2,7 +2,7 @@ import os
 import pandas as pd
 from sqlalchemy import create_engine, MetaData
 
-DB_URL = os.getenv('DB_URL', "postgresql://postgres:28642003@localhost:5432/student_data")
+DB_URL = os.getenv('DB_URL', "postgresql://postgres:xxxx@localhost:5432/student_data")
 CSV_PATH = 'datasets/burnout_dataset_clean.csv'
 
 def analyze():

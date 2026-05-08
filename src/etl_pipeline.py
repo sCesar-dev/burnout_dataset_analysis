@@ -9,7 +9,7 @@ logging.basicConfig(level=logging.INFO, format='%(asctime)s - %(levelname)s - %(
 logger = logging.getLogger(__name__)
 
 # Configurations
-DB_URL = os.getenv('DB_URL', "postgresql://postgres:28642003@localhost:5432/student_data")
+DB_URL = os.getenv('DB_URL', "postgresql://postgres:xxxx@localhost:5432/student_data")
 CSV_PATH = 'datasets/burnout_dataset_clean.csv'
 CHUNK_SIZE = 10000
 
